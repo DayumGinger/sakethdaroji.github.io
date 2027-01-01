@@ -1,0 +1,83 @@
+{
+  "profile": {
+    "name": "Saketh S Daroji",
+    "headline": "Business finance, with a builder's streak.",
+    "intro": "I work in business finance at Rusk Media and enjoy product design and building digital tools.",
+    "location": "Mumbai, India",
+    "email": "darojisaketh@gmail.com",
+    "phone": "+91-7349656335",
+    "linkedin": "https://www.linkedin.com/in/sakethsdaroji"
+  },
+  "experience": [
+    {
+      "role": "Business Finance",
+      "company": "Rusk Media",
+      "dates": "May 2026 – Present",
+      "description": "Finance owner reporting to the founders at a subscription-led media business. I look after P&L, MIS, forecasting, cash and collections, budget variance and unit economics, vendor negotiations, and trackers that save manual work."
+    },
+    {
+      "role": "Business Finance Partner",
+      "company": "BRND.ME",
+      "dates": "Oct 2024 – May 2026",
+      "description": "Owned P&L and MIS for ₹250Cr of annual revenue across 7 brands, 4 geographies and B2B, B2C and D2C channels. Drove the Annual Operating Plan, ran YoY and COGS analysis, and built inventory and pricing models with category teams."
+    },
+    {
+      "role": "Finance Associate",
+      "company": "Girish & Associates",
+      "dates": "Jan 2024 – Jun 2024",
+      "description": "Improved DCF and WACC calculations, built financial models for Sales, EBITDA, and EPS, and streamlined cash management for more accurate liquidity planning."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Harmonizing the Symphony of Predictive Finance",
+      "summary": "Three-statement modelling, forecasting and a DCF valuation.",
+      "link": "project-predictive-finance.html"
+    },
+    {
+      "title": "DuPont analysis",
+      "summary": "Return on equity of a shoe venture, broken down with DuPont analysis. Full write-up coming soon.",
+      "link": "project-dupont-analysis.html"
+    }
+  ],
+  "about": {
+    "bio": [
+      "I'm a finance professional who believes great numbers tell great stories.",
+      "I now work in Business Finance at Rusk Media. Before this, at BRND.ME, I owned P&L across a ₹250Cr portfolio spanning 7 brands, 4 geographies, and three business models — B2B, B2C, and D2C. My work sat at the intersection of financial rigour and commercial strategy, from building the Annual Operating Plan to designing inventory models that keep margins healthy.",
+      "I started my journey at PES University where I led Arthasansadha — the Finance Club — organising national and intercollege events that made finance exciting. That same mission drives my work today: making complex financial data simple, visual, and actionable."
+    ],
+    "skills": [
+      "P&L",
+      "Budgeting and forecasting",
+      "Variance analysis",
+      "COGS and margin analysis",
+      "Working capital",
+      "Vendor negotiation",
+      "Advanced Excel",
+      "Power BI",
+      "SQL (familiar)",
+      "Tally ERP 9 (familiar)"
+    ],
+    "certifications": [
+      "CMA: Foundation cleared, Intermediate in progress (ICMAI)",
+      "Google Data Analytics Professional Certificate (Coursera)"
+    ],
+    "achievements": [
+      "2× Distinction Awardee, PES University",
+      "Head of Arthasansadha, the Finance Club: led 10 events, including 1 national",
+      "Runner-up, 2090 Hackathon"
+    ]
+  },
+  "education": [
+    {
+      "course": "B.Com in Finance, CGPA 8.20",
+      "school": "PES University",
+      "dates": "2021 – 2024"
+    },
+    {
+      "course": "Pre-University in Commerce, 83.33%",
+      "school": "Sri Vidyaniketan PU College",
+      "dates": "2020 – 2021"
+    }
+  ]
+}
