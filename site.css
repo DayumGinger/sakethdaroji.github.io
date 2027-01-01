@@ -12,3 +12,26 @@ button{width:auto;background:var(--green);color:#fff;cursor:pointer}
 footer{border-top:1px solid var(--line);margin-top:64px}
 @media(max-width:640px){.row{grid-template-columns:1fr}}
 a.job{display:block;color:inherit;text-decoration:none}a.job:hover u{text-decoration-thickness:3px}li{margin-bottom:6px;max-width:68ch}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:3px solid var(--green)}
+.tabs button{background:none;color:var(--ink);border:0;margin:0;padding:12px 20px;text-align:left}.tabs small{display:block}
+.tabs [aria-selected=true]{background:var(--green);color:#fff}
+.panel h2{margin-top:32px}.panel h3{margin:40px 0 8px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:24px}
+.nums div{background:var(--mint);padding:20px}.nums strong{display:block;font-size:1.9rem;line-height:1.2}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--green);padding:4px 12px}
+.panel:not([hidden]){display:block}
+.nums div{background:var(--ink);color:#fff;border-radius:10px}.nums strong{color:#6ee7b0}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+figure{margin:0;padding:20px;background:#fff;border:1px solid var(--line);border-radius:10px}figcaption{font-weight:700}
+.bars{display:flex;justify-content:space-around;align-items:flex-end;height:190px;text-align:center}
+.bars i{display:block;width:56px;margin:auto;background:var(--line);transform-origin:bottom;animation:grow .7s ease-out}
+.bars div+div i{background:var(--green)}.bars b,.bars small{display:block}
+@keyframes grow{from{transform:scaleY(0)}}@media(prefers-reduced-motion:reduce){.bars i{animation:none}}
+.line{list-style:none;padding:0;margin-top:40px;border-left:4px solid var(--green);margin-left:10px}
+.line>li{position:relative;padding:0 0 40px 32px;max-width:none}
+.line>li::before{content:"";position:absolute;left:-13px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:5px solid var(--green)}
+time{font-weight:700;color:var(--green)}
+.role{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-top:8px}
+.role>summary b{font-size:1.8rem}.role>summary span,.role>summary em{display:block}.role>summary em{font-style:normal;color:var(--green)}
+.role h3{margin:32px 0 10px}
