@@ -14,14 +14,76 @@
       "company": "Rusk Media",
       "dates": "May 2026 – Present",
       "description": "Finance owner reporting to the founders at a subscription-led media business. I look after P&L, MIS, forecasting, cash and collections, budget variance and unit economics, vendor negotiations, and trackers that save manual work.",
-      "details": [
-        "Own P&L, MIS and forecasting for the operating cost base, including content and marketing, as the sole finance owner reporting to the founders.",
-        "Guide budget reallocation across marketing channels to improve subscription return on ad spend and contribution margin.",
-        "Lead vendor negotiations, including credit limits that fund marketing spend.",
-        "Build the subscription and cash forecasts the founders use for decisions.",
-        "Run monthly collection follow-ups and weekly cash status reporting.",
-        "Built payment gateway settlement and outflow trackers that catch mismatches and save manual work.",
-        "Run budget vs actual variance, unit economics and what-if scenarios."
+      "numbers": [
+        [
+          "₹55Cr",
+          "quarterly cost base owned"
+        ],
+        [
+          "0.4 → 0.8",
+          "subscription ROAS"
+        ],
+        [
+          "₹2Cr → ₹5.5Cr",
+          "monthly revenue growth tracked"
+        ],
+        [
+          "₹1Cr+",
+          "overdue amounts recovered"
+        ]
+      ],
+      "problems": [
+        [
+          "Marketing spend needed to work harder",
+          "Guided budget reallocation across channels, doubling subscription ROAS, and lifted contribution margin through cost control and vendor renegotiation."
+        ],
+        [
+          "Marketing needed more credit headroom",
+          "Secured an extra ₹3Cr Meta credit limit, taking it from ₹3Cr to ₹6Cr."
+        ],
+        [
+          "Overdue money was straining cash",
+          "Ran monthly collection follow-ups, moving cash flow from negative toward cash-positive."
+        ],
+        [
+          "Settlements and outflows could slip through",
+          "Built trackers that caught ₹25L+ of mismatches and save 5+ hours a week."
+        ],
+        [
+          "Founders needed a clear view to decide",
+          "Built subscription and cash forecasts, with monthly MIS, weekly cash status and what-if scenarios."
+        ]
+      ],
+      "tools": [
+        "P&L",
+        "Forecasting",
+        "Variance analysis",
+        "Unit economics",
+        "Vendor negotiation",
+        "Cash management"
+      ],
+      "charts": [
+        [
+          "Monthly revenue",
+          2,
+          5.5,
+          "₹",
+          " Cr"
+        ],
+        [
+          "Subscription ROAS",
+          0.4,
+          0.8,
+          "",
+          ""
+        ],
+        [
+          "Meta credit limit",
+          3,
+          6,
+          "₹",
+          " Cr"
+        ]
       ]
     },
     {
@@ -29,13 +91,65 @@
       "company": "BRND.ME",
       "dates": "Oct 2024 – May 2026",
       "description": "Owned P&L and MIS for ₹250Cr of annual revenue across 7 brands, 4 geographies and B2B, B2C and D2C channels. Drove the Annual Operating Plan, ran YoY and COGS analysis, and built inventory and pricing models with category teams.",
-      "details": [
-        "Owned P&L and MIS for ₹250Cr of annual revenue across 7 brands, 4 geographies and B2B, B2C and D2C channels, reporting to the finance head.",
-        "Supported Middle East net revenue growth from ₹10Cr to ₹13Cr.",
-        "Ran YoY and COGS analysis that found manufacturing and sourcing savings of about ₹42L in a typical quarter.",
-        "Lifted margin in one product category from 5% to 6.4%.",
-        "Built inventory and pricing models with category teams, reducing days of inventory by 3.",
-        "Drove the Annual Operating Plan with management and ran weekly and ad-hoc MTD reports."
+      "numbers": [
+        [
+          "₹250Cr",
+          "annual revenue P&L"
+        ],
+        [
+          "7",
+          "brands across 4 geographies"
+        ],
+        [
+          "₹42L",
+          "savings found in a typical quarter"
+        ],
+        [
+          "₹10Cr → ₹13Cr",
+          "Middle East net revenue supported"
+        ]
+      ],
+      "problems": [
+        [
+          "Costs were eating into margin",
+          "Ran YoY and COGS analysis that found manufacturing and sourcing savings."
+        ],
+        [
+          "One category's margin was thin",
+          "Lifted it from 5% to 6.4%."
+        ],
+        [
+          "Inventory was sitting too long",
+          "Built inventory and pricing models with category teams, cutting days of inventory by 3."
+        ],
+        [
+          "Teams needed one plan to work to",
+          "Drove the Annual Operating Plan with management and ran MTD reports."
+        ]
+      ],
+      "tools": [
+        "P&L",
+        "AOP",
+        "MIS",
+        "COGS",
+        "Pricing models",
+        "Inventory DOH"
+      ],
+      "charts": [
+        [
+          "Middle East net revenue",
+          10,
+          13,
+          "₹",
+          " Cr"
+        ],
+        [
+          "Margin in one product category",
+          5,
+          6.4,
+          "",
+          "%"
+        ]
       ]
     },
     {
@@ -43,10 +157,22 @@
       "company": "Girish & Associates",
       "dates": "Jan 2024 – Jun 2024",
       "description": "Improved DCF and WACC calculations, built financial models for Sales, EBITDA, and EPS, and streamlined cash management for more accurate liquidity planning.",
-      "details": [
-        "Improved DCF and WACC calculations.",
-        "Built models for sales, EBITDA and EPS.",
-        "Streamlined cash management for more accurate liquidity planning."
+      "numbers": [],
+      "problems": [
+        [
+          "Valuations needed to be sharper",
+          "Improved DCF and WACC calculations and built models for sales, EBITDA and EPS."
+        ],
+        [
+          "Liquidity planning needed accuracy",
+          "Streamlined cash management processes."
+        ]
+      ],
+      "tools": [
+        "DCF",
+        "WACC",
+        "EBITDA",
+        "Financial modelling"
       ]
     }
   ],
