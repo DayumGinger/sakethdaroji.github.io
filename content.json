@@ -250,5 +250,21 @@
       "school": "Sri Vidyaniketan PU College",
       "dates": "2020 – 2021"
     }
-  ]
+  ],
+  "home": {
+    "numbers": [
+      [
+        "₹250Cr",
+        "annual revenue P&L owned at BRND.ME"
+      ],
+      [
+        "₹55Cr",
+        "quarterly cost base owned at Rusk Media"
+      ],
+      [
+        "2×",
+        "subscription ROAS, from 0.4 to 0.8"
+      ]
+    ]
+  }
 }

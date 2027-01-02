@@ -15,7 +15,7 @@ function wire(){const pick=id=>{const r=[...document.querySelectorAll('.line li'
 addEventListener('hashchange',()=>pick(location.hash.slice(1)));pick(location.hash.slice(1))}
 function proj(d){return `<h1>Projects</h1>`+shown(d.projects).map(p=>`<article class="case"><h2>${esc(p.title)}</h2><div class="chips">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div><ol class="steps">${(p.story||[]).map((t,n)=>`<li><h3>${['Problem','Approach','Result'][n]}</h3><p>${esc(t)}</p></li>`).join('')}</ol><a href="${esc(p.link)}">Open case study →</a></article>`).join('')}
 const views={
-home:d=>`<h1>${esc(d.profile.headline)}</h1><p>${esc(d.profile.intro)}</p><h2>Experience</h2>${jobs(d)}<h2>Projects</h2>${work(d)}`,
+home:d=>`<h1>${esc(d.profile.headline)}</h1><p>${esc(d.profile.intro)}</p><p class="cta"><a href="experience.html">See my work</a><a href="contact.html">Get in touch</a></p><div class="nums">${d.home.numbers.map(n=>`<div><strong>${esc(n[0])}</strong>${esc(n[1])}</div>`).join('')}</div>`,
 about:d=>`<h1>About me</h1>${d.about.bio.map(p=>`<p>${esc(p)}</p>`).join('')}<h2>Skills</h2>${list(d.about.skills)}<h2>Education</h2>${d.education.map(e=>row(esc(e.dates),`${esc(e.course)}<br>${esc(e.school)}`)).join('')}<h2>Certifications</h2>${list(d.about.certifications)}<h2>Achievements</h2>${list(d.about.achievements)}`,
 experience:tabs,
 projects:proj,
@@ -24,7 +24,7 @@ function form(){const f=$('form'),s=f.querySelector('[role=status]');f.onsubmit=
 try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_786a4u4',template_id:'template_f7hbjoo',user_id:'4CJ9i2VpNdjfLl2u0',template_params:Object.fromEntries(new FormData(f))})});
 if(!r.ok)throw 0;f.reset();s.textContent='Message sent.'}catch{s.textContent='Message not sent. Please email me directly.'}}}
 fetch('content.json').then(r=>r.json()).then(d=>{
-$('header').innerHTML=`<a href="index.html">${esc(d.profile.name)}</a><nav>${['index:Home','about:About','experience:Experience','projects:Projects','contact:Contact'].map(x=>{const[h,t]=x.split(':');return`<a href="${h}.html"${t.toLowerCase()==page?' aria-current="page"':''}>${t}</a>`}).join('')}</nav>`;
+$('header').innerHTML=`<a href="index.html">${esc(d.profile.name)}</a><nav>${['experience:Experience','projects:Projects','about:About'].map(x=>{const[h,t]=x.split(':');return`<a href="${h}.html"${t.toLowerCase()==page?' aria-current="page"':''}>${t}</a>`}).join('')}</nav>`;
 $('main').innerHTML=views[page](d);
 $('footer').innerHTML=`<span>${esc(d.profile.location)}</span><a href="${esc(d.profile.linkedin)}">LinkedIn</a>`;
 if(page=='contact')form();
