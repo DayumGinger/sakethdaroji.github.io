@@ -196,7 +196,7 @@
     },
     {
       "title": "DuPont analysis",
-      "summary": "Return on equity of a shoe venture, broken down with DuPont analysis. Full write-up coming soon.",
+      "summary": "Return on equity of a shoe venture, broken down with DuPont analysis.",
       "link": "project-dupont-analysis.html",
       "dates": "Case study",
       "tags": [
@@ -207,7 +207,7 @@
       "story": [
         "Understand what drives a shoe venture's return on equity.",
         "DuPont analysis, breaking ROE into profitability, asset efficiency and financial leverage.",
-        "Full write-up with tables and findings coming soon."
+        "Negative average equity makes ROE negative; the income figures also need reconciling before firm conclusions."
       ]
     }
   ],
