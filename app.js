@@ -13,11 +13,12 @@ ${j.problems?`<h3>Problems I solved</h3><p>Select one to see what I did.</p>${j.
 ${j.tools?`<h3>Skills and tools</h3><div class="chips">${j.tools.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}</details></li>`).join('')+'</ol>'}
 function wire(){const pick=id=>{const r=[...document.querySelectorAll('.line li')],on=r.find(x=>x.id==id)||r[0];on.querySelector('.role').open=true;if(id)on.scrollIntoView()};
 addEventListener('hashchange',()=>pick(location.hash.slice(1)));pick(location.hash.slice(1))}
+function proj(d){return `<h1>Projects</h1>`+shown(d.projects).map(p=>`<article class="case"><h2>${esc(p.title)}</h2><div class="chips">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div><ol class="steps">${(p.story||[]).map((t,n)=>`<li><h3>${['Problem','Approach','Result'][n]}</h3><p>${esc(t)}</p></li>`).join('')}</ol><a href="${esc(p.link)}">Open case study →</a></article>`).join('')}
 const views={
 home:d=>`<h1>${esc(d.profile.headline)}</h1><p>${esc(d.profile.intro)}</p><h2>Experience</h2>${jobs(d)}<h2>Projects</h2>${work(d)}`,
 about:d=>`<h1>About me</h1>${d.about.bio.map(p=>`<p>${esc(p)}</p>`).join('')}<h2>Skills</h2>${list(d.about.skills)}<h2>Education</h2>${d.education.map(e=>row(esc(e.dates),`${esc(e.course)}<br>${esc(e.school)}`)).join('')}<h2>Certifications</h2>${list(d.about.certifications)}<h2>Achievements</h2>${list(d.about.achievements)}`,
 experience:tabs,
-projects:d=>`<h1>Projects</h1>${work(d)}`,
+projects:proj,
 contact:d=>`<h1>Get in touch</h1><p><a href="mailto:${esc(d.profile.email)}">${esc(d.profile.email)}</a><br>${esc(d.profile.phone)}<br>${esc(d.profile.location)}</p><form><input name="from_name" placeholder="Your name" required><input name="from_email" type="email" placeholder="Your email" required><textarea name="message" rows="5" placeholder="Message" required></textarea><button>Send message</button><p role="status"></p></form>`};
 function form(){const f=$('form'),s=f.querySelector('[role=status]');f.onsubmit=async e=>{e.preventDefault();s.textContent='Sending…';
 try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_786a4u4',template_id:'template_f7hbjoo',user_id:'4CJ9i2VpNdjfLl2u0',template_params:Object.fromEntries(new FormData(f))})});
