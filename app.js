@@ -6,7 +6,7 @@ const slug=j=>String(j.company).toLowerCase().replace(/[^a-z0-9]+/g,'-');
 const jobs=(d,full)=>shown(d.experience).map((j,i)=>{const h=`<h3>${esc(j.role)}, ${esc(j.company)}</h3>`;const r=row(esc(j.dates),h+(full&&j.details?list(j.details):`<p>${esc(j.description)}</p>`)+(full?'':'<p><u>View details</u></p>'),i==0);return full?`<section id="${slug(j)}">${r}</section>`:`<a class="job" href="experience.html#${slug(j)}">${r}</a>`}).join('');
 const work=d=>shown(d.projects).map(p=>row(`<a href="${esc(p.link)}">${esc(p.title)}</a>`,esc(p.summary))).join('');
 const list=l=>`<ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-function tabs(d){return `<h1>Experience</h1><p>My career, newest first. Open a role to see the work behind it.</p><ol class="line">`+
+function tabs(d){return `<h1>Scoreboard</h1><p>My career, newest first. Open a role to see the work behind it.</p><ol class="line">`+
 shown(d.experience).map(j=>`<li id="${slug(j)}"><time>${esc(j.dates)}</time><details class="role"><summary><b>${esc(j.company)}</b><span>${esc(j.role)}</span>${j.numbers?.length?`<em>${esc(j.numbers[0][0])} ${esc(j.numbers[0][1])}</em>`:''}</summary><p>${esc(j.description)}</p>
 ${j.numbers?.length?`<div class="nums">${j.numbers.map(n=>`<div><strong>${esc(n[0])}</strong>${esc(n[1])}</div>`).join('')}</div>`:''}
 ${j.problems?`<h3>Problems I solved</h3><p>Select one to see what I did.</p>${j.problems.map((p,i)=>`<details${i?'':' open'}><summary>${esc(p[0])}</summary><p>${esc(p[1])}</p></details>`).join('')}`:''}
@@ -24,7 +24,7 @@ function form(){const f=$('form'),s=f.querySelector('[role=status]');f.onsubmit=
 try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_786a4u4',template_id:'template_f7hbjoo',user_id:'4CJ9i2VpNdjfLl2u0',template_params:Object.fromEntries(new FormData(f))})});
 if(!r.ok)throw 0;f.reset();s.textContent='Message sent.'}catch{s.textContent='Message not sent. Please email me directly.'}}}
 fetch('content.json').then(r=>r.json()).then(d=>{
-$('header').innerHTML=`<a href="index.html">${esc(d.profile.name)}</a><nav>${['experience:Experience','projects:Projects','about:About'].map(x=>{const[h,t]=x.split(':');return`<a href="${h}.html"${t.toLowerCase()==page?' aria-current="page"':''}>${t}</a>`}).join('')}</nav>`;
+$('header').innerHTML=`<a href="index.html">${esc(d.profile.name)}</a><nav>${['experience:Scoreboard','projects:Projects','about:About'].map(x=>{const[h,t]=x.split(':');return`<a href="${h}.html"${h==page?' aria-current="page"':''}>${t}</a>`}).join('')}</nav>`;
 $('main').innerHTML=views[page](d);
 $('footer').innerHTML=`<span>${esc(d.profile.location)}</span><a href="${esc(d.profile.linkedin)}">LinkedIn</a>`;
 if(page=='contact')form();
