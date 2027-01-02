@@ -180,12 +180,35 @@
     {
       "title": "Harmonizing the Symphony of Predictive Finance",
       "summary": "Three-statement modelling, forecasting and a DCF valuation.",
-      "link": "project-predictive-finance.html"
+      "link": "project-predictive-finance.html",
+      "dates": "May 2024",
+      "tags": [
+        "Three-statement model",
+        "Forecasting",
+        "DCF valuation",
+        "Predictive analytics"
+      ],
+      "story": [
+        "WaveUltra, an ultrasonic cleaning equipment maker, had scaled rapidly and needed a clear view of its financial position and value.",
+        "Analysed historical statements, built three-statement forecasts and ran a DCF, with a peer set to derive beta and cost of equity.",
+        "An intrinsic equity value from the DCF, plus concrete areas to improve the financial position."
+      ]
     },
     {
       "title": "DuPont analysis",
       "summary": "Return on equity of a shoe venture, broken down with DuPont analysis. Full write-up coming soon.",
-      "link": "project-dupont-analysis.html"
+      "link": "project-dupont-analysis.html",
+      "dates": "Case study",
+      "tags": [
+        "DuPont analysis",
+        "Return on equity",
+        "Financial leverage"
+      ],
+      "story": [
+        "Understand what drives a shoe venture's return on equity.",
+        "DuPont analysis, breaking ROE into profitability, asset efficiency and financial leverage.",
+        "Full write-up with tables and findings coming soon."
+      ]
     }
   ],
   "about": {
