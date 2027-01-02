@@ -9,7 +9,6 @@ const list=l=>`<ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 function tabs(d){return `<h1>Experience</h1><p>My career, newest first. Open a role to see the work behind it.</p><ol class="line">`+
 shown(d.experience).map(j=>`<li id="${slug(j)}"><time>${esc(j.dates)}</time><details class="role"><summary><b>${esc(j.company)}</b><span>${esc(j.role)}</span>${j.numbers?.length?`<em>${esc(j.numbers[0][0])} ${esc(j.numbers[0][1])}</em>`:''}</summary><p>${esc(j.description)}</p>
 ${j.numbers?.length?`<div class="nums">${j.numbers.map(n=>`<div><strong>${esc(n[0])}</strong>${esc(n[1])}</div>`).join('')}</div>`:''}
-${j.charts?`<h3>Before and after</h3><div class="charts">${j.charts.map(([t,x,y,p,u])=>`<figure><figcaption>${esc(t)}</figcaption><div class="bars">${[['Before',x],['After',y]].map(([l,v])=>`<div><b>${p}${v}${u}</b><i style="height:${v/y*120}px"></i><small>${l}</small></div>`).join('')}</div></figure>`).join('')}</div>`:''}
 ${j.problems?`<h3>Problems I solved</h3><p>Select one to see what I did.</p>${j.problems.map((p,i)=>`<details${i?'':' open'}><summary>${esc(p[0])}</summary><p>${esc(p[1])}</p></details>`).join('')}`:''}
 ${j.tools?`<h3>Skills and tools</h3><div class="chips">${j.tools.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}</details></li>`).join('')+'</ol>'}
 function wire(){const pick=id=>{const r=[...document.querySelectorAll('.line li')],on=r.find(x=>x.id==id)||r[0];on.querySelector('.role').open=true;if(id)on.scrollIntoView()};
